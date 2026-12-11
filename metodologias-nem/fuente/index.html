@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Metodologías sociocríticas de la NEM</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+  :root{
+    --ink:#23252b;
+    --text:#33363d;
+    --muted:#5b5f68;
+    --paper:#fbfaf6;
+    --card:#f2f1ed;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--paper)}
+  body{
+    width:1400px;
+    font-family:'Nunito Sans',sans-serif;
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+  }
+  .poster{padding:56px 52px 48px}
+
+  header{text-align:center;margin-bottom:34px}
+  h1{
+    font-family:'Oswald',sans-serif;
+    font-weight:700;
+    font-size:64px;
+    line-height:1.05;
+    letter-spacing:1.5px;
+    color:var(--ink);
+    text-transform:uppercase;
+  }
+  .stripe{
+    display:flex;justify-content:center;gap:8px;margin-top:16px;
+  }
+  .stripe span{display:block;width:120px;height:7px;border-radius:4px}
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    align-items:stretch;
+  }
+  .col{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;
+       box-shadow:0 1px 0 rgba(0,0,0,.04),0 6px 18px rgba(30,30,40,.07)}
+  .campo{
+    background:var(--dark);
+    color:#fff;
+    font-family:'Oswald',sans-serif;
+    font-weight:600;
+    font-size:25px;
+    line-height:1.12;
+    letter-spacing:.8px;
+    text-transform:uppercase;
+    text-align:center;
+    padding:18px 16px 16px;
+    min-height:96px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .metodo{
+    background:var(--band);
+    color:var(--bandtext,#fff);
+    font-family:'Patrick Hand',cursive;
+    font-size:27px;
+    line-height:1.12;
+    text-align:center;
+    padding:12px 14px;
+    min-height:118px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .ciclo{
+    background:#dedcd6;
+    color:#3a3d44;
+    font-weight:700;
+    font-size:17px;
+    line-height:1.3;
+    text-align:center;
+    padding:11px 14px;
+  }
+  .body{
+    background:var(--card);
+    flex:1;
+    padding:20px 20px 24px;
+  }
+  .fase{margin-bottom:18px}
+  .fase:last-child{margin-bottom:0}
+  .fase h3{
+    font-weight:800;
+    font-size:18.5px;
+    line-height:1.22;
+    color:var(--ink);
+    text-align:center;
+    margin-bottom:7px;
+    padding-bottom:7px;
+    position:relative;
+  }
+  .fase h3::after{
+    content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);
+    width:44px;height:3px;border-radius:2px;background:var(--band);
+  }
+  .fase p,.fase li{font-size:15.5px;line-height:1.42}
+  ul{list-style:none}
+  ul.dash li{position:relative;padding-left:15px;margin-bottom:2px}
+  ul.dash li::before{content:"–";position:absolute;left:0;color:var(--dark);font-weight:800}
+  ul.momentos li{margin-bottom:2px}
+  ul.momentos b{font-weight:700;color:var(--ink)}
+  ul.ital li{font-style:italic}
+
+  .lenguajes{--dark:#1e2a4f;--band:#27a6dc}
+  .saberes  {--dark:#2e4a2b;--band:#6cbb47}
+  .etica    {--dark:#5b3a21;--band:#f0b21c;--bandtext:#3f2714}
+  .humano   {--dark:#b0202b;--band:#d8246f}
+</style>
+</head>
+<body>
+<div class="poster">
+  <header>
+    <h1>Metodologías sociocríticas de la NEM</h1>
+    <div class="stripe">
+      <span style="background:#27a6dc"></span><span style="background:#6cbb47"></span><span style="background:#f0b21c"></span><span style="background:#d8246f"></span>
+    </div>
+  </header>
+
+  <div class="grid">
+
+    <!-- LENGUAJES -->
+    <section class="col lenguajes">
+      <div class="campo">Lenguajes</div>
+      <div class="metodo">Aprendizaje basado en proyectos comunitarios</div>
+      <div class="body">
+        <div class="fase">
+          <h3>Fase 1. Planeación</h3>
+          <ul class="momentos">
+            <li><b>Momento 1.</b> Identificación</li>
+            <li><b>Momento 2.</b> Recuperación</li>
+            <li><b>Momento 3.</b> Planificación</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Fase 2. Acción</h3>
+          <ul class="momentos">
+            <li><b>Momento 4.</b> Acercamiento</li>
+            <li><b>Momento 5.</b> Comprensión y producción</li>
+            <li><b>Momento 6.</b> Reconocimiento</li>
+            <li><b>Momento 7.</b> Concreción</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Fase 3. Intervención</h3>
+          <ul class="momentos">
+            <li><b>Momento 8.</b> Integración</li>
+            <li><b>Momento 9.</b> Difusión</li>
+            <li><b>Momento 10.</b> Consideraciones</li>
+            <li><b>Momento 11.</b> Avances</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SABERES -->
+    <section class="col saberes">
+      <div class="campo">Saberes y pensamiento científico</div>
+      <div class="metodo">Aprendizaje basado en indagación. Bajo enfoque STEAM</div>
+      <div class="ciclo">Ciclo de aprendizaje para la educación en STEAM</div>
+      <div class="body">
+        <div class="fase">
+          <h3>Fase 1</h3>
+          <ul class="dash">
+            <li>Introducción</li>
+            <li>Conocimientos previos</li>
+            <li>Identificación del problema</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Fase 2</h3>
+          <ul class="dash">
+            <li>Preguntas de indagación</li>
+            <li>Explicación inicial</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Fase 3</h3>
+          <ul class="dash">
+            <li>Conclusiones relacionadas con la problemática general</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Fase 4</h3>
+          <ul class="dash">
+            <li>Presentar resultados de indagación</li>
+            <li>Se elaboran propuestas de acción para resolver la problemática general</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Fase 5</h3>
+          <ul class="dash">
+            <li>Se reflexiona sobre todo lo realizado</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Consideraciones adicionales</h3>
+          <p>Para la elaboración de un objeto o instrumento tecnológico se define la fase o fases en que se desarrollará el proceso de Diseño de Ingeniería, que consiste en:</p>
+          <ul class="dash ital" style="margin-top:4px">
+            <li>Diseño del prototipo.</li>
+            <li>Creación del prototipo.</li>
+            <li>Puesta a prueba del prototipo y su evaluación.</li>
+            <li>Mejora del prototipo, si es el caso.</li>
+            <li>Otros aspectos considerados como necesarios.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÉTICA -->
+    <section class="col etica">
+      <div class="campo">Ética, naturaleza y sociedades</div>
+      <div class="metodo">Aprendizaje basado en problemas</div>
+      <div class="body">
+        <div class="fase">
+          <h3>1. Presentamos</h3>
+          <p>Plantear la reflexión inicial.</p>
+        </div>
+        <div class="fase">
+          <h3>2. Recolectemos</h3>
+          <p>Exploran y recuperan de manera general los saberes sociales y escolares previos respecto a la temática detectada en el momento 1.</p>
+        </div>
+        <div class="fase">
+          <h3>3. Formulemos el problema</h3>
+          <p>Determinar con claridad el problema sobre el cual se trabajará, así como las inquietudes y curiosidad de los alumnos en torno al mismo.</p>
+        </div>
+        <div class="fase">
+          <h3>4. Organicemos la experiencia</h3>
+          <p>Plantear una ruta de trabajo para el proceso de indagación para argumentar una posible solución al problema planteado.</p>
+        </div>
+        <div class="fase">
+          <h3>5. Vivamos la experiencia</h3>
+          <p>Guiar a los alumnos a una indagación de corte documental y/o vivencial con la intención de aportar elementos que lo lleven a comprender el problema y, en su caso, intervenir para transformarlo.</p>
+        </div>
+        <div class="fase">
+          <h3>6. Resultados y análisis</h3>
+          <p>Se retoman el problema inicial, los hallazgos, el proceso de construcción de acuerdos, los aprendizajes obtenidos, se plantean los medios para divulgar los resultados obtenidos y, en caso de ser necesario, se identifican problemas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HUMANO -->
+    <section class="col humano">
+      <div class="campo">De lo humano y lo comunitario</div>
+      <div class="metodo">Aprendizaje servicio</div>
+      <div class="body">
+        <div class="fase">
+          <h3>Etapa 1. Punto de partida</h3>
+          <ul class="dash">
+            <li>Iniciar con actividades de sensibilización e información.</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Etapa 2. Lo que sé y lo que quiero saber</h3>
+          <ul class="dash">
+            <li>Conocer la realidad sobre la que se trabajará al recabar información y distinguir las necesidades reales.</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Etapa 3. Organicemos las actividades</h3>
+          <ul class="dash">
+            <li>Desarrollo de la planeación pedagógica con la ejecución de proyectos sociales.</li>
+            <li>Describir las actividades por realizar, de los recursos, los tiempos y responsables.</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Etapa 4. Creatividad en marcha</h3>
+          <ul class="dash">
+            <li>Puesta en práctica de lo planeado.</li>
+            <li>Seguimiento de los contenidos curriculares y del servicio.</li>
+            <li>Formalizar entre alumnos, maestros, familias.</li>
+          </ul>
+        </div>
+        <div class="fase">
+          <h3>Etapa 5. Compartimos y evaluamos lo aprendido</h3>
+          <ul class="dash">
+            <li>Realizar actividades para la evaluación final de los resultados, así como el cumplimiento de los objetivos y logros del proyecto.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+</body>
+</html>
