@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablas y figuras APA 7</title>
+<meta name="claude:search" content="Esquema de una sola diapositiva sobre tablas y figuras según las normas APA, séptima edición. Explica que las gráficas e imágenes son figuras, muestra la estructura común de número, título, cuerpo y nota, y anota una tabla y una gráfica de ejemplo con sus reglas. Diseño de póster en verde profundo, blanco y coral, como una guía rápida o chuleta de estilo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g:#00463c;--g2:#7fae9f;--lime:#e6f5c8;--coral:#ff6f59;--ink:#10231f;--mute:#51625d;--rule:#d3dcd8}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html,body{background:#fff}
+body{color:var(--ink);font:16px/1.45 Inter,Arial,sans-serif;width:1920px;height:1080px;overflow:hidden}
+.serif{font-family:Tinos,"Times New Roman",serif}
+h1,h2{font-family:"Inter Tight",Inter,Arial,sans-serif;font-weight:700;line-height:1.05}
+header{background:var(--g);color:#fff;height:158px;padding:0 56px;display:flex;align-items:center;justify-content:space-between;gap:40px}
+header h1{font-size:64px;letter-spacing:-.01em}
+header p{color:var(--lime);font-size:24px;margin-top:10px}
+header aside{color:var(--lime);font-size:15px;line-height:1.5;text-align:right;max-width:440px}
+header aside b{color:#fff;font-weight:600}
+main{display:grid;grid-template-columns:480px minmax(0,1fr) minmax(0,1fr);gap:40px;padding:24px 56px 0;height:802px}
+h2{font-size:25px;color:var(--g);margin-bottom:12px}
+section+section{margin-top:22px}
+li{list-style:none}
+
+.root{background:var(--g);color:#fff;text-align:center;border-radius:3px;padding:9px;font:700 19px/1.2 "Inter Tight",Inter,sans-serif}
+.stem{width:2px;height:12px;background:var(--g);margin:0 auto}
+.bracket{height:14px;margin:0 25%;border:2px solid var(--g);border-bottom:0}
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kid{background:var(--lime);border-radius:3px;padding:10px 12px}
+.kid b{display:block;font:700 19px/1.2 "Inter Tight",Inter,sans-serif;color:var(--g)}
+.kid p{font-size:14px;margin-top:3px}
+.kid .chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.kid .chips span{background:#fff;border-radius:3px;padding:2px 7px;font-size:13px}
+
+.row{display:grid;grid-template-columns:118px minmax(0,1fr);align-items:baseline;border-top:1px solid var(--rule);padding:8px 0;font-size:14.5px}
+.row .ex{font-size:17.5px}
+.row .ex.box{font:500 13px Inter,sans-serif;color:var(--g);border:1.5px dashed var(--g2);border-radius:3px;padding:2px 8px;justify-self:start}
+.row b{color:var(--g)}
+.small{font-size:13px;color:var(--mute);margin-top:4px}
+
+.avoid{background:var(--coral);color:#2a0d07;border-radius:4px;padding:11px 14px;font-size:14px}
+.avoid h3{font-size:15px;font-weight:700;margin-bottom:4px}
+.avoid li{padding-left:16px;position:relative;margin-top:2px}
+.avoid li::before{content:"×";position:absolute;left:0;font-weight:700}
+
+.plane{background:var(--lime);border-radius:4px;position:relative;height:730px}
+.card{position:absolute;left:22px;top:22px;width:364px;background:#fff;padding:16px 16px 14px;box-shadow:8px 10px 0 #cfe4ad}
+.card .num{font-size:16px;font-weight:700}
+.card .tit{font-size:16px;font-style:italic;line-height:1.35;margin:4px 0 12px}
+.card .nt{font-size:13px;line-height:1.4;margin-top:8px}
+.apa{border-collapse:collapse;width:100%;font-size:15px}
+.apa th{font-weight:400;text-align:center;padding:6px 4px}
+.apa td{text-align:center;padding:6px 4px}
+.apa th:first-child,.apa td:first-child{text-align:left}
+.apa thead tr:first-child th{border-top:1.5px solid var(--ink)}
+.apa .sp{border-bottom:1px solid var(--ink)}
+.apa thead tr:last-child th{border-bottom:1px solid var(--ink)}
+.apa tbody tr:last-child td{border-bottom:1.5px solid var(--ink)}
+svg.lines{position:absolute;left:0;top:0;pointer-events:none}
+.call{position:absolute;left:418px;right:16px;font-size:14px;line-height:1.3}
+.call b{color:var(--g)}
+.more{position:absolute;left:22px;right:22px;bottom:20px}
+.more h3{font-size:15px;font-weight:700;color:var(--g);margin-bottom:6px}
+.more ul{display:grid;gap:5px;font-size:14px}
+.more li{background:#fff;border-radius:3px;padding:6px 10px}
+.chart{display:block;width:100%;height:auto;font-family:Inter,Arial,sans-serif}
+
+footer{height:120px;margin:0 56px;border-top:2px solid var(--g);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding-top:16px}
+footer div{padding:0 20px;border-left:1px solid var(--rule);height:86px}
+footer div:first-child{border-left:0;padding-left:0}
+footer b{display:block;font:700 34px/1 "Inter Tight",Inter,sans-serif;color:var(--g);white-space:nowrap}
+footer span{display:block;font-size:14.5px;margin-top:7px;line-height:1.3}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Tablas y figuras en APA, 7.ª edición</h1>
+    <p>Cómo se presentan las imágenes, tablas y gráficas en un trabajo académico</p>
+  </div>
+  <aside><b>APA: American Psychological Association.</b><br>Basado en el <i>Publication Manual of the American Psychological Association</i>, 7.ª ed. (2020), capítulo 7.</aside>
+</header>
+
+<main>
+  <div style="display:flex;flex-direction:column;padding-bottom:10px">
+    <section>
+      <h2>Solo hay dos tipos</h2>
+      <div class="root">Elementos visuales</div>
+      <div class="stem"></div>
+      <div class="bracket"></div>
+      <div class="kids">
+        <div class="kid"><b>Tablas</b><p>Datos ordenados en filas y columnas.</p></div>
+        <div class="kid"><b>Figuras</b><p>Todo lo demás:</p>
+          <div class="chips"><span>Gráficas</span><span>Fotografías</span><span>Imágenes</span><span>Diagramas</span><span>Mapas</span><span>Dibujos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Las dos llevan la misma estructura</h2>
+      <div class="row"><span class="ex serif"><b style="color:var(--ink)">Tabla 1</b></span><span><b>Número</b> en negrita, alineado a la izquierda, arriba de todo</span></div>
+      <div class="row"><span class="ex serif"><i>Título breve</i></span><span><b>Título</b> en cursiva, en la línea siguiente</span></div>
+      <div class="row"><span class="ex box">cuerpo</span><span><b>Cuerpo:</b> la tabla, la gráfica o la imagen</span></div>
+      <div class="row"><span class="ex serif"><i>Nota.</i></span><span><b>Nota</b> debajo, solo si hace falta explicar, definir o dar crédito</span></div>
+      <p class="small">Número, título y nota van con interlineado doble.</p>
+    </section>
+
+    <section style="margin-top:auto">
+      <div class="avoid">
+        <h3>Evita</h3>
+        <ul>
+          <li>Decir «la tabla de abajo» o «la figura siguiente»</li>
+          <li>Poner el título debajo de la figura</li>
+          <li>Usar una imagen ajena sin citarla</li>
+          <li>Pegar capturas borrosas o con texto ilegible</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <div>
+    <h2>Cómo es una tabla</h2>
+    <div class="plane" data-plane>
+      <div class="card serif" data-card>
+        <p class="num">Tabla 1</p>
+        <p class="tit">Horas de sueño y promedio académico por semestre</p>
+        <table class="apa" data-call="&lt;b&gt;Solo líneas horizontales:&lt;/b&gt; arriba, bajo los encabezados y al final" data-fx="1" data-fy="0">
+          <thead>
+            <tr><th></th><th></th><th class="sp" colspan="2"><i>M</i> (<i>DE</i>)</th></tr>
+            <tr><th>Semestre</th><th><i>n</i></th><th>Sueño (h)</th><th><span data-call="&lt;b&gt;Encabezados&lt;/b&gt; centrados y con unidades; la primera columna, a la izquierda" data-fx="1">Promedio</span></th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Primero</td><td>42</td><td>6.1 (1.2)</td><td>7.8 (0.9)</td></tr>
+            <tr><td>Tercero</td><td>38</td><td>6.4 (1.0)</td><td><span data-call="&lt;b&gt;Datos centrados,&lt;/b&gt; con los mismos decimales" data-fx="1">8.1 (0.7)</span></td></tr>
+            <tr><td>Quinto<sup>a</sup></td><td>35</td><td>6.9 (0.8)</td><td>8.4 (0.6)</td></tr>
+            <tr><td>Séptimo</td><td>31</td><td>7.2 (0.7)</td><td>8.6 (0.5)</td></tr>
+          </tbody>
+        </table>
+        <p class="nt" data-call="&lt;b&gt;Nota general:&lt;/b&gt; empieza con &lt;i&gt;Nota.&lt;/i&gt; y define abreviaturas" data-fx="1" data-fy="0.25"><i>Nota.</i> <i>M</i> = media; <i>DE</i> = desviación estándar. Datos ilustrativos.</p>
+        <p class="nt" style="margin-top:2px"><sup>a</sup> <span data-call="&lt;b&gt;Nota específica:&lt;/b&gt; letra en superíndice, ligada a una celda" data-fx="1">Incluye a dos estudiantes de intercambio.</span></p>
+      </div>
+      <div class="more">
+        <h3>Además</h3>
+        <ul>
+          <li>Hazla con la herramienta de tablas, no con tabuladores ni espacios.</li>
+          <li>Mismo tipo de letra que el texto. El cuerpo puede ir a espacio simple, 1.5 o doble.</li>
+          <li>Notas en este orden: general, específica y de probabilidad (*<i>p</i> &lt; .05).</li>
+          <li>Si sigue en otra página, repite los encabezados de columna.</li>
+          <li>En el texto comenta lo importante; no repitas todos los datos.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <h2>Cómo es una figura</h2>
+    <div class="plane" data-plane>
+      <div class="card serif" data-card>
+        <p class="num">Figura 1</p>
+        <p class="tit">Promedio académico según las horas de sueño</p>
+        <svg class="chart" viewBox="0 0 332 244" role="img" aria-label="Gráfica de barras: el promedio sube con las horas de sueño, en primer y último año">
+          <g font-size="11" fill="#10231f">
+            <g stroke="#d3dcd8" stroke-width="1"><line x1="44" y1="40" x2="324" y2="40"/><line x1="44" y1="77.5" x2="324" y2="77.5"/><line x1="44" y1="115" x2="324" y2="115"/><line x1="44" y1="152.5" x2="324" y2="152.5"/></g>
+            <line x1="44" y1="40" x2="44" y2="190" stroke="#10231f" stroke-width="1.2"/>
+            <line x1="44" y1="190" x2="324" y2="190" stroke="#10231f" stroke-width="1.2"/>
+            <g text-anchor="end"><text x="38" y="194">0</text><text x="38" y="156.5">2.5</text><text x="38" y="119">5</text><text x="38" y="81.5">7.5</text><text x="38" y="44">10</text></g>
+            <text transform="translate(11 115) rotate(-90)" text-anchor="middle" font-size="11.5">Promedio (0 a 10)</text>
+            <rect x="62" y="79.0" width="34" height="111.0" fill="#00463c"/><rect x="98" y="71.5" width="34" height="118.5" fill="#7fae9f"/><rect x="156" y="71.5" width="34" height="118.5" fill="#00463c"/><rect x="192" y="65.5" width="34" height="124.5" fill="#7fae9f"/><rect x="250" y="65.5" width="34" height="124.5" fill="#00463c"/><rect data-call="&lt;b&gt;Colores distinguibles&lt;/b&gt;, también en gris; sin efectos 3D" data-fx="1" data-fy="0.08" x="286" y="61.0" width="34" height="129.0" fill="#7fae9f"/>
+            <g text-anchor="middle"><text x="97" y="206">Menos de 6</text><text x="191" y="206">6 a 7</text><text data-call="&lt;b&gt;Letra sans serif&lt;/b&gt; de 8 a 14 puntos dentro de la figura" data-fx="1" x="285" y="206">Más de 7</text></g>
+            <text data-call="&lt;b&gt;Ejes rotulados,&lt;/b&gt; con sus unidades" data-fx="1" x="184" y="234" text-anchor="middle" font-size="11.5">Horas de sueño por noche</text>
+            <g data-call="&lt;b&gt;Leyenda&lt;/b&gt; dentro de la figura" data-fx="1">
+              <rect x="180" y="12" width="10" height="10" fill="#00463c"/><text x="194" y="21">Primer año</text>
+              <rect x="258" y="12" width="10" height="10" fill="#7fae9f"/><text x="272" y="21">Último año</text>
+            </g>
+          </g>
+        </svg>
+        <p class="nt" data-call="&lt;b&gt;Fuente ajena:&lt;/b&gt; «Tomado de» si es igual, «Adaptado de» si la cambias" data-fx="1" data-fy="0.12"><i>Nota.</i> Adaptado de “Hábitos de sueño y rendimiento académico en universitarios”, por L. Morales y R. Vega, 2021, <i>Revista de Psicología Educativa, 14</i>(2), p. 118 (https://doi.org/10.1234/rpe.2021.142). CC BY 4.0. Datos y fuente ilustrativos.</p>
+      </div>
+      <div class="more">
+        <h3>Además</h3>
+        <ul>
+          <li>Elige la gráfica por el dato: barras para comparar, líneas para cambios en el tiempo y dispersión para relaciones.</li>
+          <li>Fotografías nítidas y recortadas; pide permiso a las personas que se puedan identificar.</li>
+          <li>Con derechos de autor: pide permiso, salvo dominio público o licencia abierta, y añade la referencia.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div><b>Mencionar</b><span>todas en el texto, por su número: «como muestra la Tabla 1»</span></div>
+  <div><b>Numerar</b><span>por orden de mención, con series separadas para tablas y figuras</span></div>
+  <div><b>Dentro</b><span>del texto, después del párrafo que la menciona por primera vez</span></div>
+  <div><b>O al final</b><span>tras las referencias, una por página: primero tablas, luego figuras</span></div>
+  <div><b>Por sí sola</b><span>cada tabla o figura debe entenderse sin leer el texto</span></div>
+  <div><b>A1, B2</b><span>numeración de tablas y figuras dentro de los anexos</span></div>
+</footer>
+
+<script>
+document.fonts.ready.then(() => {
+  for (const plane of document.querySelectorAll('[data-plane]')) {
+    const pr = plane.getBoundingClientRect();
+    const card = plane.querySelector('[data-card]').getBoundingClientRect();
+    const cx = card.right - pr.left + 10, lx = 418;
+    const pts = [...plane.querySelectorAll('[data-call]')].map(el => {
+      const r = el.getBoundingClientRect();
+      const fx = Number(el.dataset.fx ?? 1), fy = Number(el.dataset.fy ?? 0.5);
+      return { t: el.dataset.call, x: r.left - pr.left + r.width * fx + (fx === 1 ? 5 : 0), y: r.top - pr.top + r.height * fy };
+    }).sort((a, b) => a.y - b.y);
+    let s = '', prev = -Infinity;
+    for (const p of pts) {
+      const d = document.createElement('div');
+      d.className = 'call';
+      d.innerHTML = p.t;
+      plane.appendChild(d);
+      const top = Math.max(p.y - 10, prev + 14);
+      d.style.top = top + 'px';
+      prev = top + d.offsetHeight;
+      s += `<polyline points="${p.x},${p.y} ${cx},${p.y} ${lx - 6},${top + 10}" fill="none" stroke="#00463c" stroke-width="1.3"/>`;
+      s += `<circle cx="${p.x}" cy="${p.y}" r="3.2" fill="#ff6f59" stroke="#fff" stroke-width="1"/>`;
+    }
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('class', 'lines');
+    svg.setAttribute('width', pr.width);
+    svg.setAttribute('height', pr.height);
+    svg.innerHTML = s;
+    plane.appendChild(svg);
+  }
+  document.body.dataset.ready = '1';
+});
+</script>
+</body>
+</html>
