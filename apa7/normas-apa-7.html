@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Normas APA 7</title>
+<meta name="claude:search" content="Infografía de una sola diapositiva con las normas APA, séptima edición, para trabajos académicos. Muestra una página anotada con márgenes, interlineado y sangrías, los cinco niveles de encabezado, el formato de las citas en el texto y ejemplos de la lista de referencias. Diseño de póster en verde profundo, blanco y coral, parecido a una guía rápida o chuleta de estilo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--ink:#10231f;--mute:#51625d;--rule:#d3dcd8;--bar:#a9b8b3}
+*{box-sizing:border-box;min-width:0;margin:0}
+html,body{background:#fff}
+body{color:var(--ink);font:16px/1.45 Inter,Arial,sans-serif;width:1920px;height:1080px;overflow:hidden}
+.serif{font-family:Tinos,"Times New Roman",serif}
+h1,h2{font-family:"Inter Tight",Inter,Arial,sans-serif;font-weight:700;line-height:1.05}
+header{background:var(--g);color:#fff;height:158px;padding:0 56px;display:flex;align-items:center;justify-content:space-between;gap:40px}
+header h1{font-size:64px;letter-spacing:-.01em}
+header p{color:var(--lime);font-size:24px;margin-top:10px}
+header aside{color:var(--lime);font-size:15px;line-height:1.5;text-align:right;max-width:430px}
+header aside b{color:#fff;font-weight:600}
+main{display:grid;grid-template-columns:640px 500px minmax(0,1fr);gap:48px;padding:24px 56px 0;height:802px}
+h2{font-size:25px;color:var(--g);margin-bottom:12px}
+.plane{background:var(--lime);border-radius:4px;position:relative;height:756px}
+.paper{position:absolute;left:26px;top:22px;width:360px;height:466px;background:#fff;box-shadow:0 1px 0 #c9d8b5,8px 10px 0 #cfe4ad}
+.paper .area{position:absolute;inset:42.35px;outline:1.5px dashed #7fae9f}
+.paper .bar{position:absolute;height:3.5px;border-radius:2px;background:var(--bar)}
+.paper .tag{position:absolute;font-size:10.5px;font-weight:700;line-height:1;color:var(--ink)}
+.paper .ind{position:absolute;height:5px;background:var(--coral);border-radius:1px}
+.paper .pn{position:absolute;right:42.35px;top:15px;font-size:11px}
+.paper .m{position:absolute;font-size:13px;color:var(--g);font-weight:600}
+svg.lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.call{position:absolute;left:412px;width:208px;font-size:14px;line-height:1.3;transform:translateY(-50%)}
+.call b{color:var(--g)}
+.below{position:absolute;left:26px;right:26px;top:520px;display:grid;gap:18px}
+.below h3{font-size:15px;font-weight:700;color:var(--g);margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:#fff;border-radius:3px;padding:4px 9px;font-size:14px}
+.chips span i{font-style:normal;color:var(--mute)}
+.steps{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}
+.steps span{background:#fff;border-radius:3px;padding:4px 9px}
+.steps span:first-child{font-weight:700}
+.steps em{font-style:normal;color:var(--g)}
+.lv{display:grid;grid-template-columns:62px minmax(0,1fr);align-items:baseline;border-top:1px solid var(--rule);padding:5px 0}
+.lv small{font-size:13px;color:var(--mute)}
+.lv div{font-size:17.5px}
+.lv .c{text-align:center;padding-right:62px}
+.lv .in{padding-left:24px}
+.lv span{font-weight:400;font-style:normal}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{text-align:left;font-size:13px;font-weight:600;color:var(--mute);padding:0 8px 6px 0}
+td{border-top:1px solid var(--rule);padding:5px 10px 5px 0;vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+td small{display:block;font-size:13px;color:var(--mute)}
+section+section{margin-top:18px}
+.q{display:grid;gap:7px;font-size:14.5px}
+.q p{border-left:4px solid var(--g);padding:2px 0 2px 12px}
+.q b{display:block}
+.els{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.els div{background:var(--g);color:#fff;border-radius:3px;padding:8px 12px}
+.els b{display:block;font:700 20px/1.1 "Inter Tight",Inter,sans-serif}
+.els span{font-size:13px;color:var(--lime)}
+.ref{border-top:1px solid var(--rule);padding:5px 0}
+.ref small{font-size:13px;color:var(--mute);display:block;margin-bottom:2px}
+.ref p{font-size:15.5px;line-height:1.36;padding-left:26px;text-indent:-26px;overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--mute);margin-top:4px}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:3px 20px;font-size:14px;margin-top:8px;padding-top:8px;border-top:2px solid var(--g)}
+.rules li{list-style:none;padding-left:14px;position:relative}
+.rules li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;background:var(--g);border-radius:50%}
+.chg{background:var(--coral);color:#2a0d07;border-radius:4px;padding:9px 14px;margin-top:10px;font-size:14px}
+.chg h3{font-size:15px;font-weight:700;margin-bottom:4px}
+.chg ul{display:grid;grid-template-columns:1fr 1fr;gap:3px 18px;padding:0}
+.chg li{list-style:none}
+footer{height:120px;margin:0 56px;border-top:2px solid var(--g);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:start;padding-top:16px}
+footer div{padding:0 22px;border-left:1px solid var(--rule);height:86px}
+footer div:first-child{border-left:0;padding-left:0}
+footer b{display:block;font:700 42px/1 "Inter Tight",Inter,sans-serif;color:var(--g)}
+footer span{display:block;font-size:14.5px;margin-top:6px;line-height:1.3}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Normas APA, 7.ª edición</h1>
+    <p>Formato del documento, citas en el texto y lista de referencias</p>
+  </div>
+  <aside><b>APA: American Psychological Association.</b><br>Basado en el <i>Publication Manual of the American Psychological Association</i>, 7.ª ed. (2020). Aplica a trabajos de estudiantes y profesionales.</aside>
+</header>
+
+<main>
+  <div class="plane" id="plane">
+    <div class="paper serif" id="paper">
+      <div class="area"></div>
+      <span class="pn serif">4</span>
+    </div>
+    <svg class="lines" id="lines"></svg>
+    <div class="below">
+      <div>
+        <h3>Fuentes aceptadas (tamaño en puntos)</h3>
+        <div class="chips">
+          <span>Times New Roman <i>12</i></span><span>Georgia <i>11</i></span><span>Calibri <i>11</i></span><span>Arial <i>11</i></span><span>Lucida Sans Unicode <i>10</i></span><span>Computer Modern <i>10</i></span>
+        </div>
+      </div>
+      <div>
+        <h3>Portada de estudiante, en este orden</h3>
+        <div class="steps">
+          <span>Título en negrita</span><em>›</em><span>Autor(es)</span><em>›</em><span>Institución</span><em>›</em><span>Curso</span><em>›</em><span>Docente</span><em>›</em><span>Fecha</span>
+        </div>
+        <p class="note">Centrada en la mitad superior. El título va 3 o 4 líneas por debajo del margen.</p>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <section>
+      <h2>Encabezados en cinco niveles</h2>
+      <div class="lv serif"><small>Nivel 1</small><div class="c"><b>Centrado y en negrita</b></div></div>
+      <div class="lv serif"><small>Nivel 2</small><div><b>Alineado a la izquierda y en negrita</b></div></div>
+      <div class="lv serif"><small>Nivel 3</small><div><b><i>A la izquierda, en negrita y cursiva</i></b></div></div>
+      <div class="lv serif"><small>Nivel 4</small><div class="in"><b>Con sangría y negrita, con punto.</b> <span>El texto sigue.</span></div></div>
+      <div class="lv serif"><small>Nivel 5</small><div class="in"><b><i>Sangría, negrita y cursiva.</i></b> <span>El texto sigue.</span></div></div>
+    </section>
+
+    <section>
+      <h2>Citas en el texto: autor y fecha</h2>
+      <table>
+        <thead><tr><th>Autores</th><th>Parentética</th><th>Narrativa</th></tr></thead>
+        <tbody>
+          <tr><td>Uno</td><td>(Ruiz, 2019)</td><td>Ruiz (2019)</td></tr>
+          <tr><td>Dos</td><td>(Morales &amp; Vega, 2021)</td><td>Morales y Vega (2021)</td></tr>
+          <tr><td>Tres o más</td><td>(Castro et al., 2020)</td><td>Castro et al. (2020)</td></tr>
+          <tr><td>Grupo</td><td>(Organización Mundial de la Salud [OMS], 2020)<small>Después: (OMS, 2020)</small></td><td>Organización Mundial de la Salud (OMS, 2020)<small>Después: OMS (2020)</small></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Citas textuales</h2>
+      <div class="q">
+        <p><b>Menos de 40 palabras</b>Entre comillas dentro del párrafo, con la página: “…” (Ruiz, 2019, p. 23).</p>
+        <p><b>40 palabras o más</b>En bloque, sin comillas y con sangría de 1.27 cm. La cita va después del punto final: (p. 23).</p>
+        <p><b>Sin números de página</b>Indique el párrafo o la sección: (Ruiz, 2019, párr. 4).</p>
+      </div>
+    </section>
+  </div>
+
+  <div>
+    <section>
+      <h2>Lista de referencias</h2>
+      <div class="els">
+        <div><b>Autor.</b><span>¿Quién?</span></div>
+        <div><b>(Fecha).</b><span>¿Cuándo?</span></div>
+        <div><b>Título.</b><span>¿Qué?</span></div>
+        <div><b>Fuente.</b><span>¿Dónde?</span></div>
+      </div>
+      <div class="ref"><small>Artículo de revista</small><p class="serif">Morales, L., &amp; Vega, R. (2021). Hábitos de sueño y rendimiento académico en universitarios. <i>Revista de Psicología Educativa, 14</i>(2), 112–128. https://doi.org/10.1234/rpe.2021.142</p></div>
+      <div class="ref"><small>Libro</small><p class="serif">Ruiz, M. (2019). <i>Introducción a la psicología del desarrollo</i> (2.ª ed.). Editorial Académica.</p></div>
+      <div class="ref"><small>Capítulo de libro editado</small><p class="serif">Castro, P. (2020). Memoria y aprendizaje. En J. Torres (Ed.), <i>Procesos cognitivos básicos</i> (pp. 45–67). Editorial Académica.</p></div>
+      <div class="ref"><small>Página web</small><p class="serif">Instituto Nacional de Salud. (2023, 8 de marzo). <i>Cómo cuidar la salud mental en la universidad</i>. https://www.ejemplo.org/salud-mental</p></div>
+      <p class="note">Ejemplos ilustrativos: autores, títulos y enlaces inventados.</p>
+      <ul class="rules">
+        <li>Título <b>Referencias</b> centrado y en negrita, en página nueva</li>
+        <li>Orden alfabético por el apellido del primer autor</li>
+        <li>Sangría francesa de 1.27 cm y doble espacio</li>
+        <li>DOI como enlace: https://doi.org/…</li>
+        <li>Hasta 20 autores en cada referencia</li>
+        <li>Cada cita tiene su referencia, y al revés</li>
+      </ul>
+      <div class="chg">
+        <h3>Cambios respecto a la 6.ª edición</h3>
+        <ul>
+          <li>Ya no se indica la ciudad de la editorial</li>
+          <li>Ya no se escribe “Recuperado de” antes de la URL</li>
+          <li>“et al.” desde la primera cita con 3 o más autores</li>
+          <li>Encabezado de página (running head) solo en trabajos profesionales</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div><b>2.54 cm</b><span>de margen en los cuatro lados (1 pulgada)</span></div>
+  <div><b>Doble</b><span>interlineado en todo el trabajo, sin espacio extra entre párrafos</span></div>
+  <div><b>1.27 cm</b><span>de sangría en la primera línea de cada párrafo</span></div>
+  <div><b>40</b><span>palabras o más: la cita textual va en bloque</span></div>
+  <div><b>3 o más</b><span>autores: “et al.” desde la primera cita</span></div>
+  <div><b>250</b><span>palabras como máximo, en general, para el resumen</span></div>
+</footer>
+
+<script>
+{
+  const paper = document.getElementById('paper');
+  const W = 360, H = 466, m = W / 8.5, L = m / 3, ind = m / 2;
+  const y = i => m + i * L + L / 2;
+  const rows = [
+    ['h1', 'Método'], ['p', 100, 1], ['p', 98], ['p', 100], ['p', 96], ['p', 62],
+    ['h2', 'Participantes'], ['p', 100, 1], ['p', 97], ['p', 100], ['p', 70],
+    ['q', 100], ['q', 97], ['q', 100], ['q', 94], ['q', 58],
+    ['p', 100], ['p', 95], ['p', 100], ['p', 55],
+    ['p', 100, 1], ['p', 98], ['p', 100], ['p', 93], ['p', 100], ['p', 96], ['p', 40]
+  ];
+  const tw = W - 2 * m;
+  let html = '';
+  rows.forEach((r, i) => {
+    const top = y(i);
+    if (r[0] === 'h1') html += `<span class="tag" style="left:0;right:0;text-align:center;top:${top - 5}px">${r[1]}</span>`;
+    else if (r[0] === 'h2') html += `<span class="tag" style="left:${m}px;top:${top - 5}px">${r[1]}</span>`;
+    else {
+      const left = m + (r[0] === 'q' ? ind : 0) + (r[2] ? ind : 0);
+      const avail = m + tw - (m + (r[0] === 'q' ? ind : 0));
+      const width = avail * r[1] / 100 - (r[2] ? ind : 0);
+      html += `<span class="bar" style="left:${left}px;top:${top - 1.75}px;width:${width}px"></span>`;
+      if (r[2] && i === 1) html += `<span class="ind" style="left:${m}px;top:${top - 2.5}px;width:${ind - 3}px"></span>`;
+    }
+  });
+  html += `<span class="ind" style="left:${m}px;top:${y(11) - 2.5}px;width:${ind - 3}px;opacity:.55"></span>`;
+  html += `<span class="m" style="left:0;right:0;text-align:center;bottom:${m / 2 - 9}px">2.54 cm</span>`;
+  html += `<span class="m" style="left:${m / 2 - 9}px;top:50%;transform:translate(-50%,-50%) rotate(-90deg);transform-origin:center">2.54 cm</span>`;
+  paper.insertAdjacentHTML('beforeend', html);
+
+  const px = 26, py = 22, right = px + W;
+  const calls = [
+    { fx: W - m - 4, fy: 21, ty: 30, t: '<b>Número de página</b> arriba a la derecha, desde la portada' },
+    { fx: W / 2 + 26, fy: y(0), ty: 88, t: '<b>Nivel 1:</b> centrado y en negrita' },
+    { fx: m + ind / 2, fy: y(1), ty: 140, t: '<b>Sangría de 1.27 cm</b> en la primera línea' },
+    { fx: m + tw, fy: y(3), ty: 194, t: '<b>Doble espacio</b> en todo el texto' },
+    { fx: m + 70, fy: y(6), ty: 250, t: '<b>Nivel 2:</b> a la izquierda y en negrita' },
+    { fx: m + ind + 8, fy: y(13), ty: 312, t: '<b>Cita en bloque:</b> 40 palabras o más, con sangría' },
+    { fx: m + tw * 0.55, fy: y(19), ty: 372, t: '<b>Alineado a la izquierda,</b> sin justificar' },
+    { fx: W / 2 + 34, fy: H - m / 2, ty: 446, t: '<b>Márgenes de 2.54 cm</b> en los cuatro lados' }
+  ];
+  const svg = document.getElementById('lines');
+  let s = '';
+  const plane = document.getElementById('plane');
+  calls.forEach(c => {
+    const x1 = px + c.fx, y1 = py + c.fy, x2 = right + 12, x3 = 404;
+    s += `<polyline points="${x1},${y1} ${x2},${y1} ${x3},${c.ty}" fill="none" stroke="#00463c" stroke-width="1.3"/>`;
+    s += `<circle cx="${x1}" cy="${y1}" r="3.2" fill="#ff6f59" stroke="#fff" stroke-width="1"/>`;
+    plane.insertAdjacentHTML('beforeend', `<div class="call" style="top:${c.ty}px">${c.t}</div>`);
+  });
+  svg.innerHTML = s;
+}
+</script>
+</body>
+</html>
